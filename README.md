@@ -88,6 +88,12 @@ Thay vì phải tự ngồi tua lại hàng giờ video camera an ninh mỗi khi
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d8b0b829-b6a6-46ba-b012-0f63d62a7b40" />
 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d3eac6a9-e4b4-42bb-bdf6-6dd7c2191ca1" />
+<img width="446" height="592" alt="image" src="https://github.com/user-attachments/assets/9956177b-2c2d-45d2-895d-3ab7ca39c0d1" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/bb7c2659-dce2-439b-a66b-d226355bd655" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e79db399-5090-4a33-ac6f-8c48593dda19" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/9f3f24c3-820a-4013-a3b6-bc530ab3cfcb" />
+cắt video
+<img width="1914" height="1079" alt="image" src="https://github.com/user-attachments/assets/6bbaaa35-9d2f-4d67-87cd-6e27a71910c7" />
 
 ---
 
