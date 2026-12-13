@@ -1,108 +1,118 @@
 <div align="center">
 
-# 🎥 AutoCameraAI — Phần Mềm Quay Video Đóng Hàng TMĐT
+<p>
+  <a href="README.md"><b>🇺🇸 English</b></a> •
+  <a href="README.vi.md"><b>🇻🇳 Tiếng Việt</b></a>
+</p>
 
-[![Download Latest](https://img.shields.io/github/v/release/nvnguyen359/update-camera-ai?label=T%E1%BA%A3i%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t&style=for-the-badge&color=10b981)](https://github.com/nvnguyen359/update-camera-ai/releases/latest)
-[![Platform](https://img.shields.io/badge/H%E1%BB%87%20%C4%91i%E1%BB%81u%20h%C3%A0nh-Windows%2010%2F11%20(64--bit)-0078D6?style=for-the-badge&logo=windows)](https://github.com/nvnguyen359/update-camera-ai/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/nvnguyen359/update-camera-ai/total?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&style=for-the-badge&color=3b82f6)](https://github.com/nvnguyen359/update-camera-ai/releases)
+# 🎥 AutoCameraAI — AI Order Packing Video Recorder
 
-**Tự động quét mã vận đơn — Tự động quay video đóng gói 2K — Đọc tên sản phẩm ra loa — Cắt clip khiếu nại 1 chạm.**
+[![Download Latest](https://img.shields.io/github/v/release/nvnguyen359/update-camera-ai?label=Download%20Latest&style=for-the-badge&color=10b981)](https://github.com/nvnguyen359/update-camera-ai/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(64--bit)-0078D6?style=for-the-badge&logo=windows)](https://github.com/nvnguyen359/update-camera-ai/releases/latest)
+[![Languages](https://img.shields.io/badge/Languages-English%20%7C%20Ti%E1%BA%BFng%20Vi%E1%BB%87t-8b5cf6?style=for-the-badge)](README.vi.md)
+[![Downloads](https://img.shields.io/github/downloads/nvnguyen359/update-camera-ai/total?label=Downloads&style=for-the-badge&color=3b82f6)](https://github.com/nvnguyen359/update-camera-ai/releases)
 
-> 🎁 **ƯU ĐÃI ĐẶC BIỆT:**
-> *   **Tặng 60 ngày dùng thử MIỄN PHÍ** đầy đủ tính năng cho mọi máy trạm mới.
-> *   **Dùng MIỄN PHÍ** dành riêng cho **shop nhỏ dưới 20 đơn/ngày**.
+**Hands-free Barcode/QR Scanning — 2K Packing Proof Video — Two-Way Camera Speaker TTS — Instant Dispute Clip Trimming.**
 
-### 👉 [📥 TẢI BỘ CÀI ĐẶT MỚI NHẤT (.EXE) TẠI ĐÂY](https://github.com/nvnguyen359/update-camera-ai/releases/latest) 👈
+> 🎁 **FREE TIER & TRIAL:**
+> *   **60-Day FREE Full-Feature Trial** for every new workstation.
+> *   **FREE Forever** for small shops under **20 orders/day**.
 
-<!-- Chèn ảnh GIF 15-30s quay cảnh quét mã & tự động ghi hình để tăng độ tin cậy -->
-<!-- ![AutoCameraAI Demo](docs/demo.gif) -->
+### 👉 [📥 DOWNLOAD LATEST INSTALLER (.EXE)](https://github.com/nvnguyen359/update-camera-ai/releases/latest) 👈
+
+<br />
+
+<img src="https://github.com/user-attachments/assets/8cc8c5b9-d089-4615-ac79-9d474b4a76b8" alt="AutoCameraAI Live Packing Monitor" width="95%" />
 
 </div>
 
 ---
 
-## 🎯 Tại sao các shop Shopee, TikTok, Lazada, KiotViet chọn AutoCameraAI?
+## 🎯 Why E-commerce Sellers Use AutoCameraAI?
 
-Thay vì phải tự ngồi tua lại hàng giờ video camera an ninh mỗi khi khách khiếu nại thiếu hàng/tráo hàng, **AutoCameraAI** giúp bàn đóng gói hoạt động hoàn toàn tự động:
+Stop wasting hours scrubbing through raw CCTV footage to resolve missing-item or switcheroo disputes on **Shopee, TikTok Shop, Lazada, Amazon, or KiotViet**.
 
-1. **Rảnh tay 100%:** Đưa kiện hàng vào vùng quét → Tự nhận mã vận đơn → Tự quay video → Đưa kiện mới vào tự chốt đơn cũ và quay đơn mới.
-2. **Chạy siêu mượt trên máy tính yếu:** Ghi hình 2K gốc tốn gần như 0% CPU lúc đóng hàng, tự động xử lý hậu kỳ khi máy rảnh để không gây giật lag.
-3. **Tìm video trong 1 giây:** Video và ảnh chụp rõ nét được lưu theo đúng mã vận đơn. Xem lại trực tiếp trên phần mềm, trên điện thoại hoặc bấm nút **Xem Video** ngay trên giao diện KiotViet/Shopee/TikTok.
-
----
-
-## ✨ Tính năng chính
-
-### 📦 Quét mã & Ghi hình thông minh
-*   **Quét siêu nhạy mọi loại tem:** Hỗ trợ mã vạch 1D và QR Code 2D của **SPX, GHN, J&T, Viettel Post, Shopee, TikTok, KiotViet...** Đọc tốt cả tem nhỏ (1cm), tem mờ, nhăn, lóa băng keo hoặc đặt chéo góc.
-*   **Hỗ trợ Camera IP, Camera 2 Mắt & Webcam USB:** Tương thích tốt với Imou, Dahua, Ezviz, Hikvision... Hỗ trợ ghép đôi 2–3 camera trên cùng 1 bàn (`1 Cam Quét Mã + 1–2 Cam Ghi Hình`), xuất video ghép dọc sắc nét cả 2 góc nhìn.
-*   **Ảnh đối soát tức thì:** Tự động chụp khung hình rõ mã nhất và chuỗi ảnh chống nhòe trong lúc mở hộp để kiểm tra nhanh sản phẩm mà không cần tua video.
-
-### 🔊 Loa Camera 2 chiều & Tích hợp KiotViet
-*   **Phát giọng nói thẳng ra loa Camera (Imou/Dahua):** Tự động báo tiếng bíp, đọc số thứ tự đơn, hãng vận chuyển, cảnh báo che mã và **đọc tên sản phẩm** ngay tại bàn đóng gói (cách ly từng bàn, không gây ồn sang bàn khác).
-*   **Đồng bộ KiotViet & Chrome Extension:** Gắn nút **Xem Video** và **Mở Thư Mục** ngay cạnh mã đơn trên KiotViet, Shopee, TikTok, GHN. Hỗ trợ tự động bấm *"Sẵn sàng giao"* trên KiotViet sau khi đóng xong.
-
-### ✂️ Cắt clip khiếu nại & Gửi link cho khách
-*   **Studio cắt video kiểu CapCut:** Kéo thả mốc thời gian trực quan, xuất đoạn clip bằng chứng sắc nét trong **< 0.5 giây**.
-*   **Chia sẻ link xem từ xa:** Tạo đường link xem video độc lập gửi thẳng cho khách hàng qua Zalo, Facebook hoặc mã QR (khách xem trực tiếp bằng 4G không cần cài app).
-
-### 🛠️ Tiện ích quản lý kho chuyên nghiệp
-*   **3 mã QR tác vụ nhanh:** `DONHOAN` (quay bóc hàng hoàn), `NHAPHANG` (quay kiểm đếm nhập kho), `TEST` (thử góc quay/loa, tự xóa sau 2 ngày).
-*   **Đăng nhập bằng thẻ nhân viên QR:** In thẻ đeo chuẩn A7, đưa thẻ trước camera để đổi ca làm việc không cần gõ mật khẩu.
-*   **Tự phục hồi & Tự động cập nhật:** Tự kết nối lại khi camera mất điện/đổi IP; tự kiểm tra và cập nhật phiên bản mới an toàn mà không làm gián đoạn đơn đang đóng.
+1. **100% Hands-Free Workflow:** Place a parcel under the camera → Auto-detects tracking code → Starts 2K recording → Place the next parcel to automatically close the previous order and start the new one.
+2. **Ultra-Light on Low-End PCs (Featherweight Mode):** Records original 2K RTSP streams directly to disk (`~0% CPU` via stream copy) and renders watermarks/overlays in the background only when your PC is idle.
+3. **1-Second Video Lookup:** Every video and crisp snapshot is indexed by tracking code. Watch directly on PC, mobile, or click the **Play Video** button right inside your seller center via our Chrome Extension.
+4. **Multi-Language Interface & Voice (EN / VI):** Switch effortlessly between **English** and **Vietnamese** across the entire UI, watermarks, and TTS voice announcements.
 
 ---
 
-## 💻 Yêu cầu hệ thống
+## ✨ Key Features
 
-| Thành phần | Cấu hình tối thiểu | Khuyến nghị |
+### 📦 Smart Barcode/QR Scanning & Recording
+*   **High-Speed Multi-Format Scanner:** Supports 14+ 1D Barcode & 2D QR formats (**SPX, GHN, J&T, Viettel Post, Shopee, TikTok, KiotViet...**). Reads tiny labels (0.5–1cm), faded thermal prints, wrinkled plastic, tape glare, inverted codes, and tilted parcels (auto deskew).
+*   **IP Cameras, Dual-Lens & USB Webcams:** Works with Imou, Dahua, Ezviz, Hikvision, and standard USB webcams. Pair 2–3 cameras per packing table (`1 Close-up Scan Cam + 1–2 Overview Record Cams`) with automatic vertical-stack (`VStack`) HD export.
+*   **Instant Proof Snapshots:** Automatically captures the sharpest barcode frame (Golden Frame) and anti-blur snapshots during packing so you can verify items without scrubbing video.
+
+### 🔊 Two-Way Camera Speaker & E-commerce Sync
+*   **Direct Camera Speaker Output (Imou/Dahua):** Sends scan beeps, order numbers, carrier names, lost-code warnings, and **product names (TTS)** directly to your IP camera speaker via ONVIF RTSP Backchannel — isolated per packing table.
+*   **KiotViet & Marketplace Chrome Extension:** Adds 1-click **Play Video** and **Open Folder** buttons next to tracking codes on KiotViet, Shopee, TikTok, and GHN. Supports auto-marking *"Ready to Ship"* on KiotViet.
+
+### ✂️ CapCut-Style Clip Trimmer & Customer Sharing
+*   **Lossless Video Trim Studio:** Visual storyboard timeline with In/Out grips — export dispute clips in **< 0.5 seconds** with zero quality loss.
+*   **1-Click Remote Sharing:** Built-in **Cloudflare Tunnel** generates a standalone order viewer link & QR code so buyers can watch packing proof over 4G (no app or port forwarding required).
+
+### 🛠️ Warehouse Utilities
+*   **Multi-Language Support (EN / VI):** Built-in bilingual UI and multi-language Google TTS voice alerts.
+*   **Operational QR Cards:** `DONHOAN` (return-parcel unboxing), `NHAPHANG` (inbound stock check), `TEST` (quick camera/audio test, auto-cleaned after 2 days).
+*   **Touchless QR Staff Login:** Print A7 staff badges and scan in front of the camera to switch shifts without typing passwords.
+*   **Auto-Recovery & Safe Auto-Update:** Auto-reconnects after power loss or router DHCP IP changes; updates automatically without interrupting active packing sessions.
+
+---
+
+## 💻 System Requirements
+
+| Component | Minimum | Recommended |
 | :--- | :--- | :--- |
-| **Hệ điều hành** | Windows 10 (64-bit) | Windows 10 / 11 (64-bit) |
-| **CPU** | Intel Core i3 / tương đương | Intel Core i5 trở lên |
-| **RAM** | 8 GB | 16 GB (khi chạy nhiều bàn đóng gói) |
-| **Camera** | Webcam USB hoặc Camera IP hỗ trợ RTSP (Imou, Dahua, Ezviz, Hikvision...) | Camera IP 2K / Camera 2 mắt (Dual-Lens) |
+| **OS** | Windows 10 (64-bit) | Windows 10 / 11 (64-bit) |
+| **CPU** | Intel Core i3 or equivalent | Intel Core i5 or higher |
+| **RAM** | 8 GB | 16 GB (multi-table setups) |
+| **Camera** | USB Webcam or RTSP IP Camera (Imou, Dahua, Ezviz, Hikvision...) | 2K IP Camera / Dual-Lens Camera |
 
 ---
 
-## 🚀 Hướng dẫn cài đặt nhanh (3 bước)
+## 🚀 Quick Start (3 Steps)
 
-1. **Tải bộ cài:** Bấm vào [**Releases mới nhất**](https://github.com/nvnguyen359/update-camera-ai/releases/latest) và tải file `AutoCameraAI_Setup_vX.X.X.exe`.
-2. **Cài đặt:** Chạy file `.exe` vừa tải và bấm *Tiếp tục* để hoàn tất cài đặt.
-3. **Kết nối Camera:** Mở phần mềm **AutoCameraAI** → vào mục **Camera** → bấm **Dò tìm Camera tự động** (hoặc dùng điện thoại quét mã QR dưới đáy camera) để thêm vào bàn đóng gói và sử dụng ngay.
+1. **Download:** Go to [**Latest Release**](https://github.com/nvnguyen359/update-camera-ai/releases/latest) and download `AutoCameraAI_Setup_vX.X.X.exe`.
+2. **Install:** Run the `.exe` installer and follow the on-screen prompts.
+3. **Connect Camera:** Open **AutoCameraAI** → go to **Cameras** → click **Auto-Discover Cameras** (or scan the camera's QR code via phone) and start packing.
 
-> 💡 **Cập nhật phiên bản mới:** Khi có bản cập nhật mới tại repo này, phần mềm trên máy tính của bạn sẽ tự động thông báo và hỗ trợ tải/cài đặt ngay bên trong ứng dụng.
-
----
-
-## 📸 Hình ảnh thực tế
-
-<!-- Bạn tải 3-4 ảnh chụp màn hình vào thư mục docs/ của repo rồi bỏ chú thích bên dưới -->
-| Màn hình giám sát đóng hàng | Quản lý Camera & Ghép đôi 2 mắt |
-<img width="1901" height="912" alt="image" src="https://github.com/user-attachments/assets/8cc8c5b9-d089-4615-ac79-9d474b4a76b8" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/6a167663-7693-4c1c-a1ad-349eb48d355c" />
-
-| *Đang cập nhật ảnh* | *Đang cập nhật ảnh* |
-
-| Xem lại video & Ảnh đối soát | Cắt clip khiếu nại siêu tốc |
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/f4400873-1f7c-406c-ab45-62ffaa210260" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d8b0b829-b6a6-46ba-b012-0f63d62a7b40" />
-
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d3eac6a9-e4b4-42bb-bdf6-6dd7c2191ca1" />
-<img width="446" height="592" alt="image" src="https://github.com/user-attachments/assets/9956177b-2c2d-45d2-895d-3ab7ca39c0d1" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/bb7c2659-dce2-439b-a66b-d226355bd655" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e79db399-5090-4a33-ac6f-8c48593dda19" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/9f3f24c3-820a-4013-a3b6-bc530ab3cfcb" />
-cắt video
-<img width="1914" height="1079" alt="image" src="https://github.com/user-attachments/assets/6bbaaa35-9d2f-4d67-87cd-6e27a71910c7" />
+> 💡 **Automatic Updates:** Whenever a new version is published in this repository, AutoCameraAI automatically notifies you and lets you download & install updates inside the app.
 
 ---
 
-## 📞 Liên hệ & Hỗ trợ
+## 📸 Screenshots
 
-Nếu bạn cần hỗ trợ cài đặt, tư vấn chọn camera hoặc góp ý tính năng, vui lòng liên hệ trực tiếp:
+| Live Packing Monitor | Camera Management & Dual-Lens Pairing |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/8cc8c5b9-d089-4615-ac79-9d474b4a76b8" alt="Live Packing Monitor" width="100%" /> | <img src="https://github.com/user-attachments/assets/6a167663-7693-4c1c-a1ad-349eb48d355c" alt="Camera Management" width="100%" /> |
 
-*   **Điện thoại / Zalo:** [0984 136 977](https://zalo.me/0984136977)
+| Video Playback & Proof Snapshots | CapCut-Style Video Trim Studio |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/f4400873-1f7c-406c-ab45-62ffaa210260" alt="Video Playback" width="100%" /> | <img src="https://github.com/user-attachments/assets/6bbaaa35-9d2f-4d67-87cd-6e27a71910c7" alt="Video Trim Studio" width="100%" /> |
+
+<details>
+<summary><b>🖼️ Click to view more screenshots (6 images)</b></summary>
+<br />
+
+| | |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/d8b0b829-b6a6-46ba-b012-0f63d62a7b40" alt="Order Detail View" width="100%" /> | <img src="https://github.com/user-attachments/assets/d3eac6a9-e4b4-42bb-bdf6-6dd7c2191ca1" alt="Order History" width="100%" /> |
+| <img src="https://github.com/user-attachments/assets/bb7c2659-dce2-439b-a66b-d226355bd655" alt="System Features 1" width="100%" /> | <img src="https://github.com/user-attachments/assets/e79db399-5090-4a33-ac6f-8c48593dda19" alt="System Features 2" width="100%" /> |
+| <img src="https://github.com/user-attachments/assets/9f3f24c3-820a-4013-a3b6-bc530ab3cfcb" alt="System Features 3" width="100%" /> | <img src="https://github.com/user-attachments/assets/9956177b-2c2d-45d2-895d-3ab7ca39c0d1" alt="Mobile & Compact View" width="260" /> |
+
+</details>
+
+---
+
+## 📞 Contact & Support
+
+Need setup help, camera recommendations, or custom integration?
+
+*   **Phone / Zalo:** [+84 984 136 977](https://zalo.me/0984136977)
 *   **Email:** [nvnguyen2504@gmail.com](mailto:nvnguyen2504@gmail.com)
-*   **Báo lỗi kỹ thuật:** Mở [**Issue mới**](https://github.com/nvnguyen359/update-camera-ai/issues) trực tiếp trên GitHub.
+*   **Bug Reports / Feature Requests:** Open an [**Issue**](https://github.com/nvnguyen359/update-camera-ai/issues) on GitHub.
 
-⭐ *Nếu bạn thấy phần mềm hữu ích, hãy tặng **1 Star** ở góc trên bên phải để ủng hộ tác giả phát triển thêm nhiều tính năng mới!*
+⭐ *If AutoCameraAI helps your shop, please give this repo a **Star** at the top right!*
